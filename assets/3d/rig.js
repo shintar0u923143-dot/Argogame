@@ -177,7 +177,7 @@ const RIGS = {};
   part(box(1.4, .14, .1), std(0x6b3d1d, .7, 0), g, [0, .1, .34], null, false);   // tool belt
   for (let i = 0; i < 5; i++) part(box(.06, .22, .05), M.steel, g, [-.4 + i * .2, .1, .42], null, false);   // nail strips
   // circular saw blade mounted behind the pilot
-  R.saw = part(cyl(.55, .55, .04, 32), M.disc, g, [0, -1.0, .78], [Math.PI / 2 - .35, 0, 0], 2);
+  R.saw = part(cyl(.48, .48, .04, 32), M.disc, g, [0, -.98, .6], [Math.PI / 2 - .12, 0, 0], 2);   // kept low so its edge never pokes through the logo spoiler
   spoilerOn(g, -1.32, .95); R.pilot = pilotOn(g, M.yel, false); R.leds = leds(g, -.78, .37);
   for (const sx of [-1, 1]) { const c = addon(R.add, -1, new THREE.Group()); c.position.set(sx * 1.6, .1, 0); g.add(c); part(roundBox(.28, .55, .28, .06), M.red, c); const b = part(new THREE.ConeGeometry(.07, .4, 6), M.steel, c, [0, .45, 0], null, false); c.bit = b;
     addon(R.add, 4, part(box(.5, .35, .08), M.wood, g, [sx * .62, .62, .3], [0, sx * .3, 0]));
